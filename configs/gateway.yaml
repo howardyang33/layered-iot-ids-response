@@ -1,0 +1,17 @@
+random_state: 42
+models:
+  - logistic_regression
+  - sgd_log_loss
+  - shallow_decision_tree_depth5
+  - shallow_decision_tree_depth8
+  - decision_tree
+  - small_random_forest
+  - lightgbm_small
+  - lightgbm_base
+  - random_forest_all_size
+feature_sets:
+  - top10
+  - top20
+  - all
+feature_selection:
+  n_estimators: 100

@@ -1,0 +1,25 @@
+random_state: 42
+models:
+  - logistic_regression
+  - gaussian_naive_bayes
+  - sgd_log_loss
+  - shallow_decision_tree_depth3
+  - shallow_decision_tree_depth5
+  - shallow_decision_tree_depth8
+  - decision_tree
+  - small_random_forest
+feature_sets:
+  - top5
+  - top10
+  - top20
+  - all
+thresholds:
+  - 0.05
+  - 0.10
+  - 0.20
+  - 0.30
+  - 0.40
+  - 0.50
+recall_constraint: 0.95
+feature_selection:
+  n_estimators: 100

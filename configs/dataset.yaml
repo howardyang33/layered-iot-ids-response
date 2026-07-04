@@ -1,0 +1,8 @@
+raw_dir: data/raw
+out_dir: data/processed
+data_tag: multiclass_10000
+max_per_class: 10000
+test_size: 0.30
+random_state: 42
+chunk_size: 200000
+drop_other: true
